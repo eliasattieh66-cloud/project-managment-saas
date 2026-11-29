@@ -1,0 +1,14 @@
+# Installed packages (the image installs its own)
+node_modules
+npm-debug.log*
+
+# Local settings (the API address is passed in when building)
+.env
+.env.*
+
+# Build output (the image builds its own)
+dist
+
+# Docker files themselves
+Dockerfile
+.dockerignore
