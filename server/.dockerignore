@@ -1,0 +1,20 @@
+# Installed packages (the image installs its own)
+node_modules
+npm-debug.log*
+
+# Secrets and local settings
+.env
+.env.*
+
+# Files uploaded by users
+uploads
+
+# Tests (not needed to run the server)
+tests
+**/*.test.js
+vitest.config.js
+coverage
+
+# Docker files themselves
+Dockerfile
+.dockerignore
