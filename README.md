@@ -191,3 +191,16 @@ This project will focus on professional engineering practices, including:
 - Documentation
 
 The goal is to understand not only how the code works, but why it is written that way.
+
+## Running tests
+
+The server has unit and integration tests (Vitest + Supertest).
+
+1. Create a test database and run the migrations on it (see `database/migrations`).
+2. Copy `server/.env.test.example` to `server/.env.test` and fill in your database password.
+3. Run:
+
+   cd server
+   npm test
+
+Tests also run automatically on GitHub Actions for every push and pull request.
